@@ -398,7 +398,7 @@ Hager
 - [White](https://github.com/Baibajiujing)
 - [Kassahun F](https://github.com/Kas1398)
 - [Inshal 0x03a](https://github.com/0x03a)
-- [Saad Momin](https://github.m/sdmoman)
+- [Saad Momin](https://github.com/sdmoman)
 - [Vipul Pandey](https://github.com/19vip)
 - [ Anand S](https://github.com/anand1946s)
 - [Janardhan Polle](https://github.com/Jce)
