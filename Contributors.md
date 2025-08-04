@@ -1283,7 +1283,7 @@ Hager
 - [benoitmonchaninsupinfo](https://github.com/benoitmonchaninsupinfo)
 - [harsh pachouri](https://github.com/Harsh-Pachouri)
 - [NullifiedSec Aka. Mashrur Rahman](https://github.com/NullifiedSec)
-- [Nathaly Fairlie Pearson Freitas](https://github.com/NathalyFairlie)
+- [Nathaly Fairlie Pearson Freitas](https://github.m/NathalyFairlie)
 - [Priya Darshini Manda](https://github.com/mandaujjwalapriyadarshini)
 - [Antonio Thoamaz Oliveira Reis](https://github.com/antonioThomaz1903)
 - [YahiaAbdeldjalilBenyahia](https://github.com/YahiaAbdeldjalilBenyahia)
@@ -1373,3 +1373,6 @@ Hager
 - [Code-Explore-Dev](https://github.com/Code-Explorer-Dev)
 - [Anis Mandal](https://github.com/AgentPhoenix7)
 - E
+- [Alok Srivastava](https://github.com/alok-srivastava)
+- [Invalid Link](invalid-url)
+- This is a malformed line
